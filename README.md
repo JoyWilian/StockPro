@@ -16,8 +16,8 @@ Sistema web para gerenciamento de estoque, desenvolvido como projeto prático de
 
 **Tecnologias utilizadas**
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Git e GitHub
 
